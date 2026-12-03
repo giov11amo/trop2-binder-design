@@ -1,0 +1,30 @@
+{
+  "RS7": {
+    "target_pdb": "/Users/giovanni/Desktop/Foudry/foundry/TROP2/TROP2_design/structures/TROP2_A.pdb",
+    "target_chain": "A",
+    "epitope_range": [
+      237,
+      252
+    ],
+    "hotspots": [
+      245,
+      247,
+      249
+    ],
+    "glycosylation_warning": 168
+  },
+  "PrE11": {
+    "target_pdb": "/Users/giovanni/Desktop/Foudry/foundry/TROP2/TROP2_design/structures/TROP2_A.pdb",
+    "target_chain": "A",
+    "epitope_range": [
+      34,
+      72
+    ],
+    "hotspots": [
+      47,
+      49,
+      52
+    ],
+    "glycosylation_warning": 33
+  }
+}

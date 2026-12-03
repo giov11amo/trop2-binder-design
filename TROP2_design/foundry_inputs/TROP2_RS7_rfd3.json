@@ -1,0 +1,14 @@
+{
+  "RS7": {
+    "dialect": 2,
+    "input": "/Users/giovanni/Desktop/Foudry/foundry/TROP2/TROP2_design/structures/TROP2_A.pdb",
+    "contig": "80-80,/0,A32-268",
+    "infer_ori_strategy": "hotspots",
+    "select_hotspots": {
+      "A245": "CZ",
+      "A247": "CZ",
+      "A249": "OE1"
+    },
+    "is_non_loopy": true
+  }
+}
